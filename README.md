@@ -41,6 +41,7 @@ Auto-generated from the private authoring repo (matse219-instructor). Do not edi
 - [Lecture35](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture35.ipynb)
 - [Lecture36](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture36.ipynb)
 - [Lecture37](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture37.ipynb)
+- [Lecture38](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture38.ipynb)
 - [Midterm1Readiness](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Midterm1Readiness.ipynb)
 - [Midterm1Review](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Midterm1Review.ipynb)
 - [Midterm2Review](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Midterm2Review.ipynb)
@@ -61,3 +62,4 @@ Auto-generated from the private authoring repo (matse219-instructor). Do not edi
 - [Homework10Hints](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Homework10Hints.ipynb)
 - [Homework11](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Homework11.ipynb)
 - [Homework12](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Homework12.ipynb)
+- [Homework13](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Homework13.ipynb)

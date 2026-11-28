@@ -1,0 +1,179 @@
+{
+  "query": {
+    "chemsys": "Ca-O",
+    "fields": [
+      "material_id",
+      "formula_pretty",
+      "energy_above_hull",
+      "is_stable",
+      "theoretical",
+      "bulk_modulus",
+      "formation_energy_per_atom"
+    ]
+  },
+  "retrieved_utc": "2026-11-28T17:52:57.501385+00:00",
+  "db_version": "2026.09.28",
+  "data": [
+    {
+      "theoretical": true,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -2.4321373745000003,
+      "energy_above_hull": 0.21420647450000008,
+      "is_stable": false,
+      "formula_pretty": "Ca2O3",
+      "material_id": "mp-aaacluad"
+    },
+    {
+      "theoretical": false,
+      "bulk_modulus": {
+        "voigt": 105.841,
+        "reuss": 105.841,
+        "vrh": 105.841
+      },
+      "formation_energy_per_atom": -3.3060193924999997,
+      "energy_above_hull": 0.0,
+      "is_stable": true,
+      "formula_pretty": "CaO",
+      "material_id": "mp-aaaaadwf"
+    },
+    {
+      "theoretical": true,
+      "bulk_modulus": {
+        "voigt": 86.294,
+        "reuss": 85.823,
+        "vrh": 86.059
+      },
+      "formation_energy_per_atom": -3.2016949724999986,
+      "energy_above_hull": 0.10432442000000108,
+      "is_stable": false,
+      "formula_pretty": "CaO",
+      "material_id": "mp-aaabfazg"
+    },
+    {
+      "theoretical": true,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -3.096079155,
+      "energy_above_hull": 0.20994023749999968,
+      "is_stable": false,
+      "formula_pretty": "CaO",
+      "material_id": "mp-aaaciosa"
+    },
+    {
+      "theoretical": false,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -3.0962495374999994,
+      "energy_above_hull": 0.20976985500000023,
+      "is_stable": false,
+      "formula_pretty": "CaO",
+      "material_id": "mp-aaacjlff"
+    },
+    {
+      "theoretical": true,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -0.5778873412500003,
+      "energy_above_hull": 2.7281320512499994,
+      "is_stable": false,
+      "formula_pretty": "CaO",
+      "material_id": "mp-aaacpgjv"
+    },
+    {
+      "theoretical": true,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -2.994917551100001,
+      "energy_above_hull": 0.3111018413999993,
+      "is_stable": false,
+      "formula_pretty": "CaO",
+      "material_id": "mp-aaacsvow"
+    },
+    {
+      "theoretical": true,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -2.9645161929000006,
+      "energy_above_hull": 0.3415031995999991,
+      "is_stable": false,
+      "formula_pretty": "CaO",
+      "material_id": "mp-aaacswai"
+    },
+    {
+      "theoretical": true,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -3.010641076600001,
+      "energy_above_hull": 0.29537831589999897,
+      "is_stable": false,
+      "formula_pretty": "CaO",
+      "material_id": "mp-aaacswej"
+    },
+    {
+      "theoretical": false,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -0.5242677372727275,
+      "energy_above_hull": 0.0775213954545455,
+      "is_stable": false,
+      "formula_pretty": "CaO10",
+      "material_id": "mp-aaacpgup"
+    },
+    {
+      "theoretical": false,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -0.5515857118181823,
+      "energy_above_hull": 0.05020342090909047,
+      "is_stable": false,
+      "formula_pretty": "CaO10",
+      "material_id": "mp-aaacphcg"
+    },
+    {
+      "theoretical": false,
+      "bulk_modulus": {
+        "voigt": 79.714,
+        "reuss": 38.172,
+        "vrh": 58.943
+      },
+      "formation_energy_per_atom": -2.206560153333333,
+      "energy_above_hull": 0.0,
+      "is_stable": true,
+      "formula_pretty": "CaO2",
+      "material_id": "mp-aaabkddr"
+    },
+    {
+      "theoretical": false,
+      "bulk_modulus": {
+        "voigt": -130.159,
+        "reuss": -212.514,
+        "vrh": -171.337
+      },
+      "formation_energy_per_atom": -1.7121962866666671,
+      "energy_above_hull": 0.49436386666666543,
+      "is_stable": false,
+      "formula_pretty": "CaO2",
+      "material_id": "mp-aaaciliy"
+    },
+    {
+      "theoretical": true,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -1.923206321666666,
+      "energy_above_hull": 0.28335383166666706,
+      "is_stable": false,
+      "formula_pretty": "CaO2",
+      "material_id": "mp-aaackiuz"
+    },
+    {
+      "theoretical": true,
+      "bulk_modulus": null,
+      "formation_energy_per_atom": -1.9252897233333328,
+      "energy_above_hull": 0.2812704300000002,
+      "is_stable": false,
+      "formula_pretty": "CaO2",
+      "material_id": "mp-aaacpgkb"
+    }
+  ],
+  "api_meta": {
+    "api_version": "0.88.3",
+    "time_stamp": "2026-11-28T17:52:57.321241+00:00",
+    "total_doc": 15,
+    "facet": null,
+    "max_limit": 1000,
+    "default_fields": [
+      "material_id"
+    ]
+  }
+}

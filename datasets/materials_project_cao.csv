@@ -1,0 +1,16 @@
+material_id,legacy_id,formula,energy_above_hull,is_stable,theoretical,bulk_modulus_vrh_GPa,db_version
+mp-aaaaadwf,mp-2605,CaO,0.0,True,False,105.841,2026.09.28
+mp-aaabkddr,mp-634859,CaO2,0.0,True,False,58.943,2026.09.28
+mp-aaacphcg,mp-1182382,CaO10,0.05020342090909047,False,False,,2026.09.28
+mp-aaacpgup,mp-1182183,CaO10,0.0775213954545455,False,False,,2026.09.28
+mp-aaabfazg,mp-545512,CaO,0.10432442000000108,False,True,86.059,2026.09.28
+mp-aaacjlff,mp-1079707,CaO,0.20976985500000023,False,False,,2026.09.28
+mp-aaaciosa,mp-1064492,CaO,0.20994023749999968,False,True,,2026.09.28
+mp-aaacluad,mp-1120811,Ca2O3,0.21420647450000008,False,True,,2026.09.28
+mp-aaacpgkb,mp-1181909,CaO2,0.2812704300000002,False,True,,2026.09.28
+mp-aaackiuz,mp-1095665,CaO2,0.28335383166666706,False,True,,2026.09.28
+mp-aaacswej,mp-1245305,CaO,0.29537831589999897,False,True,,2026.09.28
+mp-aaacsvow,mp-1244902,CaO,0.3111018413999993,False,True,,2026.09.28
+mp-aaacswai,mp-1245200,CaO,0.3415031995999991,False,True,,2026.09.28
+mp-aaaciliy,mp-1062228,CaO2,0.49436386666666543,False,False,-171.337,2026.09.28
+mp-aaacpgjv,mp-1181903,CaO,2.7281320512499994,False,True,,2026.09.28

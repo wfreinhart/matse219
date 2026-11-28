@@ -43,6 +43,7 @@ Auto-generated from the private authoring repo (matse219-instructor). Do not edi
 - [Lecture37](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture37.ipynb)
 - [Lecture38](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture38.ipynb)
 - [Lecture39](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture39.ipynb)
+- [Lecture40](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture40.ipynb)
 - [Midterm1Readiness](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Midterm1Readiness.ipynb)
 - [Midterm1Review](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Midterm1Review.ipynb)
 - [Midterm2Review](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Midterm2Review.ipynb)

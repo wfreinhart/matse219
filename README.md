@@ -4,6 +4,9 @@ Auto-generated from the private authoring repo (matse219-instructor). Do not edi
 
 ## Lectures
 
+- [FinalPractice](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/FinalPractice.ipynb)
+- [FinalPracticeHints](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/FinalPracticeHints.ipynb)
+- [FinalReview](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/FinalReview.ipynb)
 - [Lecture01](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture01.ipynb)
 - [Lecture02](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture02.ipynb)
 - [Lecture03](https://colab.research.google.com/github/wfreinhart/matse219/blob/staging/notebooks/Lecture03.ipynb)
